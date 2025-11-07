@@ -7,7 +7,7 @@ const connectDB = require("./config/db");
 const authRoutes = require("./routes/auth");
 const taskRoutes = require("./routes/tasks");
 const errorHandler=require("./middlewares/errorHandler")
-const setupSwagger = require("./swagger");
+const setupSwagger = require("./Doc");
 
 const app = express();
 
